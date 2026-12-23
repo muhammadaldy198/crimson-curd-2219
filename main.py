@@ -1,6 +1,6 @@
 import os
 
-# Challenger 3: compound-butter soft scramble, sweet-heat axis vs feta.
+# Challenger 3: one spoon compound butter, soft-curd sweet-heat axis.
 TEXT = (
     "Melt 1 tablespoon gochujang butter, whisk in one egg, and stir "
     "60 seconds off the heat: glossy soft curds, sweet heat, and a "
